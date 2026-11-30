@@ -44,5 +44,5 @@ country filters.
 
 | File | Description |
 |------|-------------|
-| [vpn-ip-to-user-smith.png](./screenshots/vpn-ip-to-user-smith.png) | IP 107.14.182.38 resolved to user Smith — 26 events |
-| [vpn-non-france-event-detail.png](./screenshots/vpn-non-france-event-detail.png) | Full VPN event structure — field reading and log parsing |
+| [vpn-ip-to-user-smith.png](./vpn-ip-to-user-smith.png) | IP 107.14.182.38 resolved to user Smith — 26 events |
+| [vpn-non-france-event-detail.png](./vpn-non-france-event-detail.png) | Full VPN event structure — field reading and log parsing |
