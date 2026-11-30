@@ -70,11 +70,11 @@ their total login history — high-confidence anomalies for investigation.
 
 | File | Description |
 |------|-------------|
-| [windows-dedup-sourceip-dns.png](./screenshots/windows-dedup-sourceip-dns.png) | dedup by SourceIp — dns.exe on Salena.Adam host |
-| [windows-wmic-user-creation.png](./screenshots/windows-wmic-user-creation.png) | WMIC creating user Alberto — unauthorized account creation |
-| [windows-top-users.png](./screenshots/windows-top-users.png) | Top 4 users — Alberto behavioral anomaly visible |
-| [windows-eventid-distribution.png](./screenshots/windows-eventid-distribution.png) | EventID frequency baseline — 55 distinct event types |
-| [windows-user-activity-chart.png](./screenshots/windows-user-activity-chart.png) | Bar chart — user activity visualization |
-| [windows-iplocation-country.png](./screenshots/windows-iplocation-country.png) | Geo-enrichment — destination IPs mapped to countries |
-| [windows-logontype-eval.png](./screenshots/windows-logontype-eval.png) | eval classification — Network Logon vs Service logon types |
-| [vpn-rare-country-login-detection.png](./screenshots/vpn-rare-country-login-detection.png) | Statistical detection — kbrown/jsmith rare-country logins flagged |
+| [windows-dedup-sourceip-dns.png](./windows-dedup-sourceip-dns.png) | dedup by SourceIp — dns.exe on Salena.Adam host |
+| [windows-wmic-user-creation.png](./windows-wmic-user-creation.png) | WMIC creating user Alberto — unauthorized account creation |
+| [windows-top-users.png](./windows-top-users.png) | Top 4 users — Alberto behavioral anomaly visible |
+| [windows-eventid-distribution.png](./windows-eventid-distribution.png) | EventID frequency baseline — 55 distinct event types |
+| [windows-user-activity-chart.png](./windows-user-activity-chart.png) | Bar chart — user activity visualization |
+| [windows-iplocation-country.png](./windows-iplocation-country.png) | Geo-enrichment — destination IPs mapped to countries |
+| [windows-logontype-eval.png](./windows-logontype-eval.png) | eval classification — Network Logon vs Service logon types |
+| [vpn-rare-country-login-detection.png](./vpn-rare-country-login-detection.png) | Statistical detection — kbrown/jsmith rare-country logins flagged |
