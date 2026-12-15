@@ -18,7 +18,7 @@ and advanced SPL query writing against Windows Sysmon and VPN datasets.
 |---|---|---|
 | [`thm-soc-l1-alert-reporting/`](./thm-soc-l1-alert-reporting/) | SIEM alert triage — phishing, web scanning, domain discovery | True/False Positive classification |
 | [`thm-splunk-basics/`](./thm-splunk-basics/) | VPN log analysis — IP resolution, user filtering, country queries | SPL fundamentals, spath parsing |
-| [`thm-splunk-exploring/`](./thm-splunk-exploring/)thm-splunk-exploring | Windows Sysmon analysis — process chains, user behavior, anomaly detection | Advanced SPL, WMIC abuse detection |
+| [`thm-splunk-exploring/`](./thm-splunk-exploring/) thm-splunk-exploring | Windows Sysmon analysis — process chains, user behavior, anomaly detection | Advanced SPL, WMIC abuse detection |
 | [`thm-elastic-stack-basics/`](./thm-elastic-stack-basics/) | Kibana Discover and Lens on VPN logs — failed logins, source IP profiling | KQL, Elastic visualization |
 
 ---
